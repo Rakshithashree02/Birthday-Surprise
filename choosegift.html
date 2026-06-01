@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise | Choose Your Gift</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="choosegift">
+  <div class="page-shell">
+    <div class="floating-hearts page-hearts" aria-hidden="true"></div>
+    <div class="background-blur blur-two"></div>
+    <div class="background-blur blur-three"></div>
+
+    <main class="card page-card fade-in">
+      <span class="eyebrow">Choose your gift</span>
+      <h1>Scratch each card and see which birthday wish steals your heart.</h1>
+      <p class="section-text">
+        Use your cursor or finger to scratch the silver layer. Each card reveals one sweet birthday gift idea underneath.
+      </p>
+
+      <section class="gift-grid">
+        <article class="gift-scratch-card" data-gift-title="Bouquet" data-gift-message="A dreamy bouquet, chosen with all my love.">
+          <div class="gift-scratch-inner">
+            <div class="gift-reveal">
+              <span class="gift-icon">💐</span>
+              <h2>Bouquet</h2>
+              <p>A soft armful of flowers to make your birthday bloom.</p>
+            </div>
+            <canvas class="scratch-canvas" width="320" height="260"></canvas>
+            <div class="scratch-label">Scratch me</div>
+          </div>
+        </article>
+
+        <article class="gift-scratch-card" data-gift-title="Chocolates" data-gift-message="A sweet box of chocolates, just for your smile.">
+          <div class="gift-scratch-inner">
+            <div class="gift-reveal">
+              <span class="gift-icon">🍫</span>
+              <h2>Chocolates</h2>
+              <p>A little box of sweetness for the sweetest celebration.</p>
+            </div>
+            <canvas class="scratch-canvas" width="320" height="260"></canvas>
+            <div class="scratch-label">Scratch me</div>
+          </div>
+        </article>
+
+        <article class="gift-scratch-card" data-gift-title="Dress" data-gift-message="A beautiful dress for your special glow.">
+          <div class="gift-scratch-inner">
+            <div class="gift-reveal">
+              <span class="gift-icon">👗</span>
+              <h2>Dress</h2>
+              <p>Something lovely to match the way you light up a room.</p>
+            </div>
+            <canvas class="scratch-canvas" width="320" height="260"></canvas>
+            <div class="scratch-label">Scratch me</div>
+          </div>
+        </article>
+
+        <article class="gift-scratch-card" data-gift-title="Watches" data-gift-message="A lovely watch to carry this moment with you.">
+          <div class="gift-scratch-inner">
+            <div class="gift-reveal">
+              <span class="gift-icon">⌚</span>
+              <h2>Watches</h2>
+              <p>A timeless little gift for unforgettable days ahead.</p>
+            </div>
+            <canvas class="scratch-canvas" width="320" height="260"></canvas>
+            <div class="scratch-label">Scratch me</div>
+          </div>
+        </article>
+
+        <article class="gift-scratch-card" data-gift-title="Movie or Beach Out" data-gift-message="A perfect day out: movie or beach, your choice.">
+          <div class="gift-scratch-inner">
+            <div class="gift-reveal">
+              <span class="gift-icon">🎬</span>
+              <h2>Movie or Beach Out</h2>
+              <p>A cozy date or a breezy escape, whichever makes you smile more.</p>
+            </div>
+            <canvas class="scratch-canvas" width="320" height="260"></canvas>
+            <div class="scratch-label">Scratch me</div>
+          </div>
+        </article>
+      </section>
+
+      <div class="button-row">
+        <a class="button secondary-button" href="surprise.html">Back To Surprise</a>
+        <a class="button primary-button" href="thankyou.html">Finally</a>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="gift-toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise | Main Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="surprise">
+  <div class="page-shell">
+    <div class="floating-hearts page-hearts" aria-hidden="true"></div>
+    <div class="background-blur blur-one"></div>
+    <div class="background-blur blur-four"></div>
+
+    <main class="card hero-card surprise-card fade-in">
+      <span class="eyebrow">The special moment</span>
+      <h1 class="birthday-title">Happy Birthday ❤️</h1>
+      <p class="intro-text">
+        You deserve softness, joy, healing, laughter, and every beautiful thing this year can bring.
+        Thank you for being wonderfully you.
+      </p>
+      <p class="tap-hint">Tap the buttons and little surprises below to make this birthday moment even more magical.</p>
+
+      <section class="cake-section">
+        <div class="section-heading">
+          <h2>Make a birthday wish</h2>
+          <p>Tap the cake to blow out the candles and make the moment feel extra magical.</p>
+        </div>
+
+        <button class="cake-scene" id="cake-button" type="button" aria-label="Blow out the birthday candles">
+          <span class="cake-candles">
+            <span class="candle"><span class="flame"></span></span>
+            <span class="candle"><span class="flame"></span></span>
+            <span class="candle"><span class="flame"></span></span>
+          </span>
+          <span class="cake-top"></span>
+          <span class="cake-middle"></span>
+          <span class="cake-bottom"></span>
+          <span class="cake-plate"></span>
+        </button>
+      </section>
+
+      <section class="letter-section">
+        <div class="section-heading">
+          <h2>Open your love letter</h2>
+          <p>Tap the envelope to reveal a sweet note waiting just for you.</p>
+        </div>
+
+        <div class="butterfly-burst" id="butterfly-burst" aria-hidden="true"></div>
+
+        <button class="envelope-card" id="letter-button" type="button" aria-label="Open the love letter">
+          <span class="envelope-shell">
+            <span class="envelope-flap"></span>
+            <span class="envelope-seal">❤</span>
+            <span class="envelope-pocket"></span>
+            <span class="letter-paper">
+              <span class="letter-title">To My Dearest</span>
+              <span class="letter-line">You are my favorite kind of magic.</span>
+              <span class="letter-line">May your year be gentle, bright, and full of beautiful moments.</span>
+              <span class="letter-line">Happy Birthday, beautiful soul ❤️</span>
+            </span>
+          </span>
+        </button>
+      </section>
+
+      <div class="button-row">
+        <button class="button primary-button" id="open-surprise" type="button">Open My Message</button>
+        <button class="button secondary-button" id="play-music" type="button">Play Music</button>
+      </div>
+
+      <a class="button secondary-button" href="choosegift.html">Choose Your Gift</a>
+      <a class="button ghost-button" href="thankyou.html">Final Page</a>
+    </main>
+  </div>
+
+  <div class="modal" id="surprise-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close message">×</button>
+      <span class="eyebrow">A note from the heart</span>
+      <h2>You are deeply cherished.</h2>
+      <p>
+        On your birthday, I just want you to remember how much light you bring into the lives around you.
+        Your kindness, your smile, your warmth, and your heart make the world gentler and brighter.
+      </p>
+      <p>
+        I hope this year gives back to you all the love you so effortlessly give to others.
+        Keep shining, keep dreaming, and keep being the beautiful soul you are.
+      </p>
+    </div>
+  </div>
+
+  <audio id="birthday-audio" loop>
+    <source src="Thozhi.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="toast" id="love-toast" role="status" aria-live="polite"></div>
+  <div class="toast" id="cake-toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

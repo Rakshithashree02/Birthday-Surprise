@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise | Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="quiz">
+  <div class="page-shell">
+    <div class="floating-hearts page-hearts" aria-hidden="true"></div>
+    <div class="background-blur blur-two"></div>
+    <div class="background-blur blur-four"></div>
+
+    <main class="card page-card fade-in">
+      <span class="eyebrow">Fun little quiz</span>
+      <h1>Let’s see how well you know this love-filled universe.</h1>
+      <p class="section-text">
+        Tap an answer to reveal a playful response.
+      </p>
+
+      <section class="quiz-list">
+        <article class="quiz-card">
+          <h2>1. What makes your smile unforgettable?</h2>
+          <div class="answer-group">
+            <button class="answer-button" type="button" data-message="Correct ❤️ It lights up absolutely everything.">Its sparkle</button>
+            <button class="answer-button" type="button" data-message="Wrong 😜 Though honestly, this is cute too.">Its mystery</button>
+            <button class="answer-button" type="button" data-message="Almost ❤️ But the sparkle wins today.">Its calmness</button>
+          </div>
+        </article>
+
+        <article class="quiz-card">
+          <h2>2. Which moment feels the most like us?</h2>
+          <div class="answer-group">
+            <button class="answer-button" type="button" data-message="Correct ❤️ Simple moments become special with you.">Laughing together</button>
+            <button class="answer-button" type="button" data-message="Wrong 😜 Nice try, but it has to be the laughter.">Waiting in traffic</button>
+            <button class="answer-button" type="button" data-message="Sweet answer ❤️ but our laughter is unbeatable.">Watching the sky</button>
+          </div>
+        </article>
+
+        <article class="quiz-card">
+          <h2>3. What should a birthday be filled with?</h2>
+          <div class="answer-group">
+            <button class="answer-button" type="button" data-message="Correct ❤️ Love, cake, and warm memories always.">Love and cake</button>
+            <button class="answer-button" type="button" data-message="Wrong 😜 Sleep matters, but not more than celebration.">Just naps</button>
+            <button class="answer-button" type="button" data-message="Cute answer ❤️ but today deserves extra joy too.">Rainy playlists</button>
+          </div>
+        </article>
+
+        <article class="quiz-card">
+          <h2>4. Who deserves the happiest day ever?</h2>
+          <div class="answer-group">
+            <button class="answer-button" type="button" data-message="Correct ❤️ You, without question.">You</button>
+            <button class="answer-button" type="button" data-message="Wrong 😜 This round belongs to you only.">Nobody</button>
+            <button class="answer-button" type="button" data-message="Sweet, but today is all about you ❤️">Everyone equally</button>
+          </div>
+        </article>
+      </section>
+
+      <a class="button primary-button" href="surprise.html">See Your Surprise</a>
+    </main>
+  </div>
+
+  <div class="toast" id="quiz-toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
